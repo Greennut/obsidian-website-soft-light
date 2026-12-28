@@ -263,4 +263,10 @@ html body input.accent-accent-500[type="checkbox"]:checked {
     background-position: center !important;
     background-repeat: no-repeat !important;
 }
+    html body main mark {
+    background-color: #fde68a !important; /* 原半透明深色模式高亮底 */
+    color: #161616 !important; /* 原深色模式浅色字 */
+    -webkit-text-fill-color: #161616 !important; /* 防止移动端 WebKit 继承浅色填充 */
+}
+
 }
